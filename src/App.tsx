@@ -15,7 +15,6 @@ import DeliveryRequestPage from '@/pages/DeliveryRequestPage';
 import QuotePage from '@/pages/QuotePage';
 import ContactPage from '@/pages/ContactPage';
 import { PrivacyPolicyPage, TermsPage, CookiePolicyPage } from '@/pages/LegalPages';
-import AdminApp from '@/admin/AdminApp';
 
 function PublicLayout() {
   return (
@@ -64,7 +63,6 @@ export default function App() {
           <Route path="/cookie-policy" element={<CookiePolicyPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
-        <Route path="/admin/*" element={<AdminApp />} />
       </Routes>
     </BrowserRouter>
   );
