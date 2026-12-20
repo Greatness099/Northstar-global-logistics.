@@ -63,6 +63,7 @@ export default function App() {
           <Route path="/cookie-policy" element={<CookiePolicyPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
+<Route path="/admin/*" element={<AdminApp />} />
       </Routes>
     </BrowserRouter>
   );
